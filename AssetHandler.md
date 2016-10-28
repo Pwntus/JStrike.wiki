@@ -10,23 +10,24 @@ Class to load various assets.
 The constructor takes no arguments.
 
 ## Properties
-**.jobs**
+`.jobs`
 
 Array holding job objects.
 
-**.jobStatus**
+`.jobStatus`
 
 Array holding percentage loaded for each job.
 
-**.waitGroup**
+`.waitGroup`
 
 Integer equivalent to the jobs array length.
 
-**.weapons**
+`.weapons`
 
 Object containing a key-object pair of loaded weapons.
 
-**.graphicsHandler**
+`.graphicsHandler`
+
 Reference to a GraphicsHandler object.
 
 ## Methods
