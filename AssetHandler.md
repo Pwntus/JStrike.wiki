@@ -1,6 +1,10 @@
 # AssetHandler
 Class to load various assets.
 
+[Properties](#properties)
+
+[Methods](#methods)
+
 ## Constructor
 **AssetHandler()**
 
