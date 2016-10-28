@@ -10,69 +10,37 @@ Player class controlling movement and states.
 The constructor takes no arguments.
 
 ## Properties
-`.graphicsHandler`
+`.graphicsHandler` - Reference to a GraphicsHandler object.
 
-Reference to a GraphicsHandler object.
+`.controls` - THREE.PointerLockControls object.
 
-`.controls`
+`.velocity` - THREE.Vector3 object.
 
-THREE.PointerLockControls object.
+`.height` - Integer player height.
 
-`.velocity`
+`.weight` - Integer player weight.
 
-THREE.Vector3 object.
+`.speed` - Integer player speed.
 
-`.height`
+`.friction` - Factor to reduce player movement.
 
-Integer player height.
+`.jumpVelocity` - Integer velocity force.
 
-`.weight`
+`.airBorne` - Boolean airborne status.
 
-Integer player weight.
+`.moving` - Boolean moving status.
 
-`.speed`
+`.aiming` - Boolean aiming status.
 
-Integer player speed.
+`.shooting` - Boolean shooting status.
 
-`.friction`
+`.rayspace` - Integer length before raycaster should stop a collision.
 
-Factor to reduce player movement.
+`.focus` - Boolean pointerlock status.
 
-`.jumpVelocity`
+`.delta` - Current frame delta time.
 
-Integer velocity force.
-
-`.airBorne`
-
-Boolean airborne status.
-
-`.moving`
-
-Boolean moving status.
-
-`.aiming`
-
-Boolean aiming status.
-
-`.shooting`
-
-Boolean shooting status.
-
-`.rayspace`
-
-Integer length before raycaster should stop a collision.
-
-`.focus`
-
-Boolean pointerlock status.
-
-`.delta`
-
-Current frame delta time.
-
-`.keys`
-
-Object containing key status.
+`.keys` - Object containing key status.
 
 ## Methods
 
