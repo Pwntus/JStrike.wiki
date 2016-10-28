@@ -48,7 +48,7 @@ The constructor takes no arguments.
 
 Set the GraphicsHandler reference.
 
-**.setControls ( `boolean` state )**
+**.setControls ( `bool` state )**
 
 Enable / disable the .controls property.
 
@@ -64,7 +64,7 @@ Return the .controls property position object.
 
 Return a normalized THREE.Vector3 direction vector of the .controls property.
 
-**setKey ( `int` key, `boolean` direction )**
+**setKey ( `int` key, `bool` direction )**
 
 Update the .keys property and appropriate state properties.
 Call .graphicsHandler.zoom() with the .aiming state.
