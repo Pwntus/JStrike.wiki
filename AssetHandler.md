@@ -22,21 +22,15 @@ The constructor takes no arguments.
 
 ## Methods
 
-**.init ( graphicsHandler )**
-
-`graphicsHandler` object
+**.init ( `object` graphicsHandler )**
 
 Set the GraphicsHandler reference.
 
-**.addJob ( job )**
-
-`job` object
+**.addJob ( `object` job )**
 
 Prepend a job object to the .jobs property.
 
-**.getWeapon ( weapon )**
-
-`weapon` string
+**.getWeapon ( `string` weapon )**
 
 Return the weapon object from the .weapons property.
 
