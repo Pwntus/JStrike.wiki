@@ -1,4 +1,3 @@
-# AssetHandler
 Class to load various assets.
 
 [Properties](#properties)
@@ -6,7 +5,7 @@ Class to load various assets.
 [Methods](#methods)
 
 ## Constructor
-**AssetHandler()**
+**AssetHandler ()**
 
 The constructor takes no arguments.
 
