@@ -10,6 +10,10 @@ Class to load various assets.
 The constructor takes no arguments.
 
 ## Properties
+`.graphicsHandler`
+
+Reference to a GraphicsHandler object.
+
 `.jobs`
 
 Array holding job objects.
@@ -25,10 +29,6 @@ Integer equivalent to the jobs array length.
 `.weapons`
 
 Object containing a key-object pair of loaded weapons.
-
-`.graphicsHandler`
-
-Reference to a GraphicsHandler object.
 
 ## Methods
 
