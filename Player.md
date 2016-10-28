@@ -44,21 +44,15 @@ The constructor takes no arguments.
 
 ## Methods
 
-**.init ( graphicsHandler )**
-
-`graphicsHandler` object
+**.init ( `object` graphicsHandler )**
 
 Set the GraphicsHandler reference.
 
-**.setControls ( state )**
-
-`state` boolean
+**.setControls ( `boolean` state )**
 
 Enable / disable the .controls property.
 
-**.setPosition ( pos )**
-
-`pos` object
+**.setPosition ( `object` pos )**
 
 Set the .controls property position (move player camera).
 
@@ -70,11 +64,7 @@ Return the .controls property position object.
 
 Return a normalized THREE.Vector3 direction vector of the .controls property.
 
-**setKey ( key, direction )**
-
-`key` integer
-
-`direction` boolean
+**setKey ( `int` key, `boolean` direction )**
 
 Update the .keys property and appropriate state properties.
 Call .graphicsHandler.zoom() with the .aiming state.
