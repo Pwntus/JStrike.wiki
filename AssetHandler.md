@@ -34,13 +34,19 @@ Reference to a GraphicsHandler object.
 
 **.init ( graphicsHandler )**
 
+`graphicsHandler` object
+
 Set the GraphicsHandler reference.
 
 **.addJob ( job )**
 
+`job` object
+
 Prepend a job object to the .jobs property.
 
 **.getWeapon ( weapon )**
+
+`weapon` string
 
 Return the weapon object from the .weapons property.
 
