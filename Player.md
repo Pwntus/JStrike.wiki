@@ -24,8 +24,6 @@ The constructor takes no arguments.
 
 `.friction` - Factor to reduce player movement.
 
-`.jumpVelocity` - Integer velocity force.
-
 `.airBorne` - Boolean airborne status.
 
 `.moving` - Boolean moving status.
